@@ -11,6 +11,7 @@ the `contrib` and `toolchains` folders.
    * if you are using a VM, make sure to enable the FTDI USB device (Devices -> USB Devices menu)
 2. Pull the latest code:
    * from the `pecs-chair` repository in the base directory, run `git pull origin master`
+   * from `toolchains/stormport` directory, run `git remote show origin`. If it returns `samkumar99/stormport`, then run `git checkout kernel0scruffles`. If it does *not* say `samkumar99/stormport`, then follow instructions [here].
    * from the `toolchains/stormport` directory, run `git pull origin kernel0scruffles`
 
 #### Pre-flashed Chair
@@ -39,3 +40,4 @@ Run `./init_chair.py ; reset`. You will do this 3 times, each time following a d
 1. "chair" -- "reset" -- "no"
 2. "chair" -- "name" -- type in chair ID from label on back of chair -- "no"
 3. "chair" -- "flash" -- "no"
+
