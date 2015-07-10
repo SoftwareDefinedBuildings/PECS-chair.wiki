@@ -41,3 +41,20 @@ Run `./init_chair.py ; reset`. You will do this 3 times, each time following a d
 2. "chair" -- "name" -- type in chair ID from label on back of chair -- "no"
 3. "chair" -- "flash" -- "no"
 
+## Setting up from the VM
+
+From the base directory, run:
+
+```bash
+$ mv contrib sdb_contrib
+$ git clone https://github.com/SoftwareDefinedBuildings/PECS-chair
+$ ln -s PECS-chair contrib
+$ cd toolchains
+$ mv stormport sdb_stormport
+$ git clone https://github.com/samkumar99/stormport sam_stormport
+$ ln -s sam_stormport stormport
+$ cd stormport && git checkout kernel0scruffles && git pull origin kernel0scruffles
+```
+## Setting up a New Environment
+
+Clone https://github.com/SoftwareDefinedBuildings/firestorm_environment, and run `sudo ./bootstrap.sh` on a recent Debian-based distro.
