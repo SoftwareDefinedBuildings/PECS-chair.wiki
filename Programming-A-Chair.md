@@ -13,7 +13,7 @@ the `contrib` and `toolchains` folders.
    * from the `pecs-chair` repository in the base directory, run `git pull origin master`
    * from the `toolchains/stormport` directory, run `git pull origin kernel0scruffles`
 
-### Pre-flashed Chair
+#### Pre-flashed Chair
 
 **If your chair has already been programmed by Gabe or Michael, use these instructions. Else, use the "new chair" instructions below.**
 
@@ -21,4 +21,20 @@ From the base directory, `cd contrib/app/PECS-chair`
 
 Edit the `init_chair.py` script so that [this line](https://github.com/SoftwareDefinedBuildings/PECS-chair/blob/master/app/PECS-chair/init_chair.py#L29) matches the path of your repository. If on the VM, you shouldn't have to change this.
 
-Run `./init_chair.py`, select the "chair" option, then the "flash" option, then the "no" option to opt-out of changing the chair ID.
+Run `./init_chair.py ; reset`, select the "chair" option, then the "flash" option, then the "no" option to opt-out of changing the chair ID.
+
+#### New Chair
+
+From the base directory, `cd contrib/app/PECS-chair`
+
+Run the following commands -- you should not see any output after these commands are run. If you do, please file an issue.
+
+```bash
+$ sload ping
+$ sload factoryinit
+```
+
+Run `./init_chair.py ; reset`. You will do this 3 times, each time following a different set of instructions. Follow in this order:
+1. "chair" -- "reset" -- "no"
+2. "chair" -- "name" -- <type in chair ID from label on back of chair> -- "no"
+3. "chair" -- "flash" -- "no"
