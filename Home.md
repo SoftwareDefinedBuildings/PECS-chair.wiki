@@ -12,5 +12,6 @@ Each time a user experiences a problem with the chairs, they should file a GitHu
 Each issue *will contain*:
 * the chair identifier (4 alphanumeric digits from the back of the chair, e.g. 'f00b')
 * description of what the user was attempting to do
-* description of what the chair did
+* description of what the chair/phone did
 * description of what the user did to address the issue, and whether or not that fix worked
+* the last time the chair and phone were programmed
