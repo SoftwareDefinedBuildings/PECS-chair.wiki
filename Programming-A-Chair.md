@@ -37,5 +37,5 @@ $ sload factoryinit
 Run `./init_chair.py ; reset`. You will do this 3 times, each time following a different set of instructions. Follow in this order:
 
 1. "chair" -- "reset" -- "no"
-2. "chair" -- "name" -- <type in chair ID from label on back of chair> -- "no"
+2. "chair" -- "name" -- type in chair ID from label on back of chair -- "no"
 3. "chair" -- "flash" -- "no"
